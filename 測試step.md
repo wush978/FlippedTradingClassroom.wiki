@@ -1,7 +1,7 @@
 ## 翻轉交易測試：
 ***
 1. 打開終端機
-2. 輸入`git clone https://github.com/wush978/ FlippedTradingClassroom.git`
+2. 輸入`git clone https://github.com/wush978/ FlippedTradingClassroom.git` \n
    把翻轉交易clone下來到你想要放的資料夾裡面
 3. 輸入`cd FlippedTradingClassroom`
    把目錄移到FlippedTradingClassroom
